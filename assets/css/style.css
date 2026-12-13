@@ -44,3 +44,5 @@ th, td { border: 1px solid var(--muted); padding: .3rem .7rem; }
 article p:has(+ .caption),
 article p:has(+ .caption) img { margin-bottom: 0; }
 .caption { text-align: center; font-size: .8rem; line-height: 1.4; color: var(--muted); margin-top: .3rem; }
+article > h1 { margin-bottom: .1em; }
+article > time { display: block; text-align: right; line-height: 1.2; }
