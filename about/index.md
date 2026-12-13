@@ -3,7 +3,6 @@ layout: default
 title: Who am I
 permalink: /about/
 ---
-# Who am I
 
 I'm a software developer.
 I'm <span id="age">{{ site.time | date: "%Y" | minus: 1993 }}</span> years old and I live in Italy.
