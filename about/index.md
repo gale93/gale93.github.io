@@ -4,8 +4,12 @@ title: Who am I
 permalink: /about/
 ---
 
-I'm a software developer.
+Hi! I'm Matteo, a software developer.
 I'm <span id="age">{{ site.time | date: "%Y" | minus: 1993 }}</span> years old and I live in Italy.
+
+I guess I've always liked talking to computers.
+
+My Github page (though I don't post very often): [gale93](https://github.com/gale93)
 
 ## AI policy
 
