@@ -9,7 +9,10 @@ I'm <span id="age">{{ site.time | date: "%Y" | minus: 1993 }}</span> years old a
 
 I guess I've always liked talking to computers.
 
-My Github page (though I don't post very often): [gale93](https://github.com/gale93)
+## Links
+
+- [GitHub](https://github.com/gale93) (I don't post very often)
+- [LinkedIn](https://www.linkedin.com/in/matteo-galeotti/)
 
 ## AI policy
 
