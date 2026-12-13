@@ -4,3 +4,7 @@ lang: en
 url: https://gale93.github.io
 markdown: kramdown
 exclude: [README.md]
+
+kramdown:
+  input: GFM
+  hard_wrap: true
