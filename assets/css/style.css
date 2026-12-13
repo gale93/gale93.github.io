@@ -41,5 +41,6 @@ pre code { padding: 0; }
 blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
 table { display: block; overflow-x: auto; border-collapse: collapse; }
 th, td { border: 1px solid var(--muted); padding: .3rem .7rem; }
-article img { max-width: min(100%, 22rem); max-height: 20rem; width: auto; }
-.caption { text-align: center; font-size: .95rem; color: var(--muted); margin-top: -.75rem; }
+article p:has(+ .caption),
+article p:has(+ .caption) img { margin-bottom: 0; }
+.caption { text-align: center; font-size: .8rem; line-height: 1.4; color: var(--muted); margin-top: .3rem; }
