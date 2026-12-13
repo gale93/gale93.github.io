@@ -1,6 +1,6 @@
 ---
 layout: article
-title: My Last Tech Demo
+title: My last tech demo
 date: 2026-12-13
 ---
 
