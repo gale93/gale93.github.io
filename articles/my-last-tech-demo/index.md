@@ -4,7 +4,7 @@ title: My Last Tech Demo
 date: 2026-12-13
 ---
 
-## Opening
+## TL;DR
 
 A year and a half ago, I wrote my last piece of software without any kind of AI assistance, while learning Rust during my summer vacation.
 Here are some thoughts on what writing (much) less code means to me and how it is changing my life.
