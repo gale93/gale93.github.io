@@ -1,48 +1,13 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>gale93 — Coming Soon</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      background: #090909;
-      color: #ff922b;
-      font-family: Arial, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 6vw, 4rem);
-      letter-spacing: 3px;
-      font-weight: 700;
-    }
-
-    p {
-      color: #777;
-      margin-top: 20px;
-      letter-spacing: 3px;
-      font-size: 0.8rem;
-    }
-  </style>
-</head>
-
-<body>
-  <main>
-    <h1>site launching soon</h1>
-    <p>gale93.github.io</p>
-  </main>
-</body>
-</html>
+---
+layout: default
+---
+<h1>Articles</h1>
+{% assign articles = site.pages | where: "layout", "article" | sort: "date" | reverse %}
+<ul class="list">
+  {% for a in articles %}
+  <li>
+    <a href="{{ a.url | relative_url }}">{{ a.title }}</a>
+    <time datetime="{{ a.date | date_to_xmlschema }}">{{ a.date | date: "%b %Y" }}</time>
+  </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,43 @@
+/* All colours and sizes of the site are set here */
+:root {
+  color-scheme: dark;
+  --bg: #15120f;
+  --surface: #201b16;
+  --text: #f2b36b;
+  --accent: #ff8a1f;
+  --muted: #a98058;
+  --width: 68ch;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: var(--width);
+  padding: 0 1.25rem 5rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.125rem/1.7 Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
+  overflow-wrap: break-word;
+}
+header, nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+header { justify-content: space-between; padding: 1.75rem 0; margin-bottom: 3rem; border-bottom: 1px solid var(--surface); }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+header a { text-decoration: none; }
+header a:hover, nav a[aria-current] { text-decoration: underline; }
+.brand { font-weight: 700; }
+h1, h2, h3 { color: var(--accent); line-height: 1.2; margin: 2em 0 .6em; }
+h1 { font-size: 2.2rem; margin-top: 0; }
+time { color: var(--muted); font-size: .95rem; }
+.list { list-style: none; padding: 0; }
+.list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--surface); }
+.list a { font-size: 1.35rem; text-decoration: none; }
+.list a:hover { text-decoration: underline; }
+.list time { white-space: nowrap; }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; border-radius: 4px; }
+pre, code { background: var(--surface); font-family: Consolas, Menlo, monospace; font-size: .9em; }
+code { padding: .1em .3em; }
+pre { padding: 1rem; overflow-x: auto; }
+pre code { padding: 0; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+table { display: block; overflow-x: auto; border-collapse: collapse; }
+th, td { border: 1px solid var(--muted); padding: .3rem .7rem; }
