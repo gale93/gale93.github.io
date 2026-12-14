@@ -25,7 +25,7 @@ Back then, I wasn't using any kind of LLM-assisted development yet. So, step by 
 
 ## A Reflection
 
-Building a small tech demo with a working game was always something I genuinely proud of.
+Building a small tech demo with a working game is something I have always been genuinely proud of.
 I enjoyed creating it, I learned something along the way, and I got to show it off to colleagues and friends.
 It was a little hobby that made me a better programmer, and a small trophy I could add to my ego collection.
 
